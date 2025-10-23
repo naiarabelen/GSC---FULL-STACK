@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mi pagina</title>
+    <link rel="stylesheet" href="ejercicio1.css" />
+  </head>
+  <body>
+    <!-- 1. heading nivel 2, y 2 parrafos -->
+    <h2>Historia del Lorem Ipsum</h2>
+    <p>
+      El Lorem Ipsum fue concebido como un texto de relleno, formateado de una
+      cierta manera para permitir la presentación de elementos gráficos en
+      documentos, sin necesidad de una copia formal. El uso de Lorem Ipsum
+      permite a los diseñadores reunir los diseños y la forma del contenido
+      antes de que el contenido se haya creado, dando al diseño y al proceso de
+      producción más libertad.
+    </p>
+    <p>
+      Se cree ampliamente que la historia de Lorem Ipsum se origina con Cicerón
+      en el siglo I aC y su texto De Finibus bonorum et malorum. Esta obra
+      filosófica, también conocida como En los extremos del bien y del mal, se
+      dividió en cinco libros. El Lorem Ipsum que conocemos hoy se deriva de
+      partes del primer libro Liber Primus y su discusión sobre el hedonismo,
+      cuyas palabras habían sido alteradas, añadidas y eliminadas para
+      convertirlas en un latín sin sentido e impropio. No se sabe exactamente
+      cuándo el texto recibió su forma tradicional actual. Sin embargo, las
+      referencias a la frase "Lorem Ipsum" se pueden encontrar en la Edición de
+      la Biblioteca Clásica Loeb de 1914 del De Finibus en las secciones 32 y
+      33. Fue en esta edición del De Finibus en la que H. Rackman tradujo el
+      texto.
+    </p>
+
+    <!-- 2. ordered list con 3 items -->
+    <ol>
+      <li>Primer elemento</li>
+      <li>Segundo elemento</li>
+      <li>Tercer elemento</li>
+    </ol>
+
+    <!-- 3. unordered list con 3 items -->
+    <ul>
+      <li>Primer elemento</li>
+      <li>Segundo elemento</li>
+      <li>Tercer elemento</li>
+    </ul>
+  </body>
+
+  <!-- 4. Crear 2 <div>, dentro de cada div: agregar una imagen, un h2 para mostrar un titulo para esa imagen y un <p> con breve descripcion.-->
+  <div>
+    <img
+      src="https://picsum.photos/300/200?image=10"
+      alt="Descripción de la imagen 1"
+    />
+
+    <h2>Agua salada</h2>
+
+    <p>Paisaje de montañas</p>
+  </div>
+
+  <div>
+    <img
+      src="https://picsum.photos/300/200?image=450"
+      alt="Descripción de la imagen 2"
+    />
+
+    <h2>Agua dulce</h2>
+
+    <p>Paisaje de montañas</p>
+  </div>
+  <!-- 5. Crear 3 enlaces/links apuntando a sitios diferentes.-->
+
+  <a href="https://www.google.com">Ir a Google</a>
+  <a href="https://www.youtube.com">Ir a YouTube</a>
+  <a href="https://www.github.com">Ir a GitHub</a>
+
+  <!-- 6. Crear menú de navegación <nav> usando una unordered list <ul> que contenga 3 items con links cada uno.-->
+  <nav>
+    <ul>
+      <li><a href="#inicio">Inicio</a></li>
+      <li><a href="#servicios">Servicios</a></li>
+      <li><a href="#contacto">Contacto</a></li>
+    </ul>
+  </nav>
+
+  <!-- 7. Crear un form con un input tipo texto, que tenga placeholder Buscar y un botón que diga Buscar. -->
+
+  <form>
+    <input type="text" placeholder="Buscar" />
+    <button>Buscar</button>
+  </form>
+
+  <!-- 8. Agregar al form, un input tipo texto para Nombre-->
+
+  <form>
+    <input type="text" placeholder="Buscar" />
+    <button>Buscar</button>
+    <input type="text" name="nombre" placeholder="Nombre" />
+  </form>
+
+  <!--9. Agregar al form, un textarea para Descripción.-->
+
+  <form>
+    <input type="text" placeholder="Buscar" />
+    <button>Buscar</button>
+    <input type="text" name="nombre" placeholder="Nombre" />
+    <textarea name="descripcion" placeholder="Descripción"></textarea>
+  </form>
+
+  <!-- 10.  Crear footer que contenga el siguiente párrafo: &copy; 2024 Fullstack.-->
+
+  <footer>
+    <p>&copy; 2024 Fullstack.</p>
+  </footer>
+
+  <!-- 11. Plus: agregar placeholders en los inputs y textarea (utilizado en los puntos anteriores)-->
+
+  <!-- 12. Plus: agregar labels y ids para input y textarea.-->
+  <form>
+    <label for="nombre">Nombre:</label>
+    <input
+      type="text"
+      id="nombre"
+      name="nombre"
+      placeholder="Ingresa tu nombre"
+    />
+
+    <label for="descripcion">Descripción:</label>
+    <textarea
+      id="descripcion"
+      name="descripcion"
+      placeholder="Cuentanos algo..."
+    ></textarea>
+  </form>
+
+  <!-- 13. Plus: agregar 3 items más, dentro de un item de la <nav>, usando <ul> y <li>-->
+
+  <nav>
+    <ul>
+      <li><a href="#inicio">Inicio</a></li>
+      <li>
+        <a href="#servicios">Servicios</a>
+        <ul>
+          <li><a href="#diseno">Diseño Web</a></li>
+          <li><a href="#desarrollo">Desarrollo Frontend</a></li>
+          <li><a href="#backend">Desarrollo Backend</a></li>
+        </ul>
+      </li>
+      <li><a href="#contacto">Contacto</a></li>
+    </ul>
+  </nav>
+
+  <!-- 14. Plus: agregar 2 inputs más con labels y ids que elijan.-->
+
+  <form>
+    <label for="email">Email:</label>
+    <input
+      type="email"
+      id="email"
+      name="email"
+      placeholder="tu_email@ejemplo.com"
+    />
+
+    <label for="telefono">Teléfono:</label>
+    <input
+      type="tel"
+      id="telefono"
+      name="telefono"
+      placeholder="123-456-7890"
+    />
+  </form>
+
+ <!-- Ejercicio 1: Filas por defecto -->
+
+    <section>
+      <h3>Ejercicio 1: Flexbox en fila (default)</h3>
+      <div class="container">
+        <div class="item">Item 1</div>
+        <div class="item">Item 2</div>
+        <div class="item">Item 3</div>
+      </div>
+    </section>
+
+<!-- Ejercicio 2: Columna -->
+    <section>
+      <h3>Ejercicio 2: Flexbox en columna</h3>
+      <div class="container">
+        <div class="item">Item 1</div>
+        <div class="item">Item 2</div>
+        <div class="item">Item 3</div>
+      </div>
+    </section>
+
+
+  <!-- Ejercicio 3: Columna inversa -->
+    <section>
+      <h3>Ejercicio 3: Columna inversa</h3>
+      <div class="container">
+        <div class="item">Item 1</div>
+        <div class="item">Item 2</div>
+        <div class="item">Item 3</div>
+      </div>
+    </section>
+
+
+     <!-- Ejercicio 4: Fila inversa -->
+    <section>
+      <h3>Ejercicio 4: Fila inversa</h3>
+      <div class="container">
+        <div class="item">Item 1</div>
+        <div class="item">Item 2</div>
+        <div class="item">Item 3</div>
+      </div>
+    </section>
+
+    <!-- Ejercicio 5: Cambia flex-direction en dispositivos grandes -->
+
+    <section>
+      <h3>Ejercicio 5: Flex-direction cambia en pantallas grandes</h3>
+      <style>
+        @media (min-width: 768px) {
+        }
+      </style>
+      <div class="container container-large">
+        <div class="item">Item 1</div>
+        <div class="item">Item 2</div>
+        <div class="item">Item 3</div>
+      </div>
+    </section>
+
+  <!-- Ejercicio 6: Cambia flex-direction en pantallas pequeñas -->
+    <section>
+      <h3>Ejercicio 6: Flex-direction cambia en pantallas pequeñas</h3>
+      <style>
+        @media (max-width: 500px) {
+        }
+      </style>
+      <div class="container container-small">
+        <div class="item">Item 1</div>
+        <div class="item">Item 2</div>
+        <div class="item">Item 3</div>
+      </div>
+    </section>
+
+
+        <!-- Ejercicio 7: Justificar contenido centrado -->
+    <section>
+      <h3>Ejercicio 7: Centrado vertical en columna</h3>
+      <div class="container" style="height: 200px">
+        <div class="item">Item 1</div>
+        <div class="item">Item 2</div>
+        <div class="item">Item 3</div>
+      </div>
+    </section>
+
+ <!-- Ejercicio 8: Distribuir espacio uniformemente -->
+    <section>
+      <h3>Ejercicio 8: Distribuir espacio con 'space-around'</h3>
+      <div class="container">
+        <div class="item">Item 1</div>
+        <div class="item">Item 2</div>
+        <div class="item">Item 3</div>
+      </div>
+    </section>
+
+  <!-- Ejercicio 9: Distribuir espacio entre items -->
+    <section>
+      <h3>Ejercicio 9: Distribuir espacio con 'space-between'</h3>
+      <div class="container">
+        <div class="item">Item 1</div>
+        <div class="item">Item 2</div>
+        <div class="item">Item 3</div>
+      </div>
+    </section>
+
+ <!-- Ejercicio 10: Flex en pantallas pequeñas y grandes -->
+    <section>
+      <h3>
+        Ejercicio 10: Cambiar en pantallas pequeñas y grandes: flex-direction,
+        justify-content y align-items. Nota: se puede agregar height al
+        contenedor (ej: 400px) para notar los cambios.
+      </h3>
+      <style>
+        @media (max-width: 400px) {
+        }
+
+        @media (min-width: 1000px) {
+        }
+      </style>
+      <div class="container container-responsive">
+        <div class="item">Item 1</div>
+        <div class="item">Item 2</div>
+        <div class="item">Item 3</div>
+      </div>
+    </section>
+
+    <h2>Ejercicios de Media Queries</h2>
+
+    
+</html>
